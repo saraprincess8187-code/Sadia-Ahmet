@@ -1,0 +1,46 @@
+body {
+    background-color: #ffc2d1;
+}
+
+/* Header */
+header {
+    background-color: #fdd5df; 
+    color: orchid; 
+    text-align: center;
+    text-shadow: #572E54;
+    font-size: large;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    background-color: rgba(255, 182, 193, 0.7);
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: hsl(340, 60%, 30%);
+    text-decoration: none;
+    margin: 10px;
+}
+
+.title {
+    color: rgb(150, 50, 80);
+}
+
+#topic {
+    color: hsl(330, 70%, 50%);
+}
+dd{
+    
+    color: #693B69;
+}
+dt{
+    font-weight: bold;
+    color: #5d063b;
+}
+footer {
+    background-color: #c61ca4;
+    color: rgba(156, 32, 150, 0.9);
+}
